@@ -30,7 +30,7 @@ License: https://creativecommons.org/licenses/by/4.0/
 
 ## Modifications and lineage
 
-W12-T2 defines provenance only and does not publish generated geometry. W12-T3 must update the asset-store copy of this notice with exact low/mid/high filenames, source checksums, structure-map checksums, tool versions, arguments, output checksums, byte sizes, and a statement that resolution, compression, and invalid source normals were modified. Atlas coordinates, handedness, and structure identity must not be changed.
+W12-T3 publishes deterministic low/mid/high derivatives and stable structure maps. The content-addressed generated manifest records every source/output/map checksum, byte size, exact argument, validation measurement, and tool version. The derivatives change mesh resolution, quantization/compression, and invalid source normals only. Atlas coordinates, handedness, named structure identity/hierarchy, source-relative transforms, material classes, and conservative topology classification are preserved.
 
 SomaRoute is an educational anatomical reference, not a diagnostic device or a substitute for professional medical advice.
 
