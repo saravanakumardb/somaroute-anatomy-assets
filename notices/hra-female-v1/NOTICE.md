@@ -34,6 +34,21 @@ W12-T3 publishes deterministic low/mid/high derivatives and stable structure map
 
 SomaRoute is an educational anatomical reference, not a diagnostic device or a substitute for professional medical advice.
 
+## W16 staged candidates — not yet runtime anatomy
+
+The following female HRA records have passed W16-T0 source feasibility but are
+not included in the delivered atlas until W16-T2 creates and immutably
+publishes verified derivatives: blood vasculature, trachea, main bronchi,
+bilateral ureters, urinary bladder, small and large intestine, pancreas,
+spleen, sternum, manubrium, intervertebral disks, bilateral knees, spinal
+cord, uterus, bilateral ovaries, bilateral fallopian tubes, thymus, bilateral
+palatine tonsils, and lymph node. Their exact CC BY 4.0 citations, source and
+crosswalk URLs, SHA-256 values, byte sizes, and record versions are retained
+in `docs/evidence/W16-T0/official-hra-candidate-audit.json`; the validated
+non-runtime manifest is `src/anatomy/W16CandidateManifest.ts`. They must not
+be loaded, substituted for unavailable anatomy, or represented as published
+assets before the W16-T2 immutable-publication gate succeeds.
+
 ## Generated W12-T3 lineage
 
 Toolchain: Node 25.2.1; npm 11.6.2; glTF Transform 4.4.0; glTF Validator 2.0.0-dev.3.10; gltfpack 1.2.0; meshoptimizer 1.2.0.
@@ -61,5 +76,11 @@ Toolchain: Node 25.2.1; npm 11.6.2; glTF Transform 4.4.0; glTF Validator 2.0.0-d
 | brain-female-v1.4 | low | `d04a0330cfc2cbafa52eaed37e9b4258acea122a43596c817723c0e6c9229b68` | `b8ca3a508a707ef9d1106fd9c7571868f22b91687ac707a0d249c0dd9968c14c` | 1029452 | `-i {source} -o {output} -cc -kn -km -ke -vp 15 -vn 10 -si 0.03 -sp -se 0.01 --repair-structures Allen_amygdaloid_complex_L,Allen_amygdaloid_complex_R,Allen_white_matter_of_forebrain_L,Allen_white_matter_of_forebrain_R --recompress -i {source} -o {output} -cc -kn -km -ke -vp 15 -vn 10` |
 | brain-female-v1.4 | mid | `2227ba22fe6cd1b268ac47ce6806550616d1cd3f86de6777de407b9c5785e63d` | `f6eb684eaed629c3b7912b52fb7f60ab47523409415cd88e53ef5aa29446752d` | 2885964 | `-i {source} -o {output} -cc -kn -km -ke -vp 15 -vn 10 -si 0.35 -sp -se 0.001 --repair-structures Allen_amygdaloid_complex_L,Allen_amygdaloid_complex_R --recompress -i {source} -o {output} -cc -kn -km -ke -vp 15 -vn 10` |
 | brain-female-v1.4 | high | `51335dbe9cf00f7e2006b1627b73835484b15f6b6397f4b0e3e0706599981b66` | `b4af598e9a46cddfd2cb069b380c196e9747815db8225378bb575e6ed0e6ac3b` | 3222132 | `-i {source} -o {output} -cc -kn -km -ke -vp 15 -vn 10` |
+| ovary-female-left-v1.3 | low | `de2320a37f86d018f2ba82a49c46799798443caee4b22d609667cb486427358c` | `6ab3a543e4aed51baa668bd9943d9c31a8aa784be5773030c03b7d7422217516` | 4080 | `-i {source} -o {output} -cc -kn -km -ke -vp 14 -vn 10 -si 0.03 -sp -se 0.003` |
+| ovary-female-left-v1.3 | mid | `0aa1f3bc1626188bc8907171d9ffe0721d1585767a38d0badd01cc5b5dddda7e` | `caf810647b6210f209981c30099243630c5dc069a35d8489ae79aaf25e062898` | 4180 | `-i {source} -o {output} -cc -kn -km -ke -vp 14 -vn 10 -si 0.35 -sp -se 0.001` |
+| ovary-female-left-v1.3 | high | `0aa1f3bc1626188bc8907171d9ffe0721d1585767a38d0badd01cc5b5dddda7e` | `df007009ba3e2c0ccc5367058391342743c5ef66af69079f46723e49e03a7e50` | 4180 | `-i {source} -o {output} -cc -kn -km -ke -vp 14 -vn 10` |
+| ovary-female-right-v1.3 | low | `bda04072e2d10024bf1c867f3fc1d10a907ed680105e6c93f7b016d7cf195770` | `1d6ba3f1820981a875b2ba9fe908c5b6c896afadb06d04478a27b75fbc922758` | 4004 | `-i {source} -o {output} -cc -kn -km -ke -vp 14 -vn 10 -si 0.03 -sp -se 0.003` |
+| ovary-female-right-v1.3 | mid | `cb131c8bc054df0aff7b16b6f94967a96aab0a60ba3741879971152218c79dfa` | `fd39b7988ab865e266c76758676aa75bdb235f2f41c03be569791692bd9d578d` | 4080 | `-i {source} -o {output} -cc -kn -km -ke -vp 14 -vn 10 -si 0.35 -sp -se 0.001` |
+| ovary-female-right-v1.3 | high | `cb131c8bc054df0aff7b16b6f94967a96aab0a60ba3741879971152218c79dfa` | `b9a37eab5a120d49d5f40e332a015c31636d7b66578eb3d29c7341a7208f1738` | 4080 | `-i {source} -o {output} -cc -kn -km -ke -vp 14 -vn 10` |
 
 These derivatives change mesh resolution, quantization/compression, and invalid source normals only. They preserve the HRA female atlas coordinate frame, named structure identity, hierarchy, material classes, clinical handedness, and conservative source topology classification.
